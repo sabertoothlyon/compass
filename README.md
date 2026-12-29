@@ -8,3 +8,5 @@ Points directly to what its holder desires most in the world instead of magnetic
 Touch the compass to point directly to the thing you desire most in the world.
 
 Live: https://sabertoothlyon.github.io/compass/
+
+Themes: pick Original, Pirate, Vice Sunset, Vessel Ops, Kualoa, or Plain from the Theme menu (bottom-right); your choice is remembered.
